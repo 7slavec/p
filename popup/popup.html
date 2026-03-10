@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Magnit Nutrition</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <div class="title-row">
+          <h1>Пищевая ценность</h1>
+          <button id="scanAll" type="button" class="scan-all" disabled>
+            Сканировать всё
+          </button>
+        </div>
+        <p id="subtitle">Сканирование списка товаров...</p>
+      </header>
+      <section id="products" class="products" aria-live="polite"></section>
+      <p id="status" class="status"></p>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
